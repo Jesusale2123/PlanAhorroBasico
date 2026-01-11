@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Python testing cache
+.pytest_cache/
+
+# IDE/editor settings
+.vscode/
+.idea/
